@@ -1,2 +1,5 @@
-# ganesh-bhat
-Digital visiting card — Ganesh Bhat [cb:d32bc4cb-faa1-4edd-a8ad-6f32693ccaa8]
+# Ganesh Bhat — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/ganesh-bhat/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
